@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/hero.png" alt="AI Creator Studio" width="100%" />
+<a href="https://youtu.be/t8Yy31EH1GM" title="Watch the free 13-hour course on YouTube">
+  <img src="assets/course-on-youtube.jpg" alt="Build an AI SaaS with Next.js 16: watch the free 13-hour course on YouTube" width="100%" />
+</a>
+
+<sub>▶ Click the image to watch the free 13-hour course on YouTube</sub>
 
 # AI Creator Studio · Starter Kits
 
@@ -16,6 +20,16 @@ Start from the same foundation the course builds on, then add your own product.
 </div>
 
 ---
+
+## Links
+
+| | |
+| --- | --- |
+| ▶ **Free 13-hour course (YouTube)** | [youtu.be/t8Yy31EH1GM](https://youtu.be/t8Yy31EH1GM) |
+| 🛒 **Full source code ($29)** | [buymeacoffee.com/reactbd/e/605148](https://buymeacoffee.com/reactbd/e/605148) |
+| 🌐 **Live demo** (press "Try the demo account") | [aicreator.reactbd.com](https://aicreator.reactbd.com) |
+| 🧰 **This starter kit** | [foundation/](foundation) · [setup guide](foundation/README.md) |
+| ☕ **More projects by reactbd** | [buymeacoffee.com/reactbd](https://buymeacoffee.com/reactbd/extras) |
 
 ## The kits
 
@@ -48,6 +62,14 @@ Sign in with `demo@example.com` / `DemoStudio123!`, or create your own account. 
     <td><img src="assets/foundation-dashboard-dark.png" alt="Dashboard in dark mode" /></td>
   </tr>
 </table>
+
+## Get the full app
+
+<a href="https://buymeacoffee.com/reactbd/e/605148" title="Get the full AI Creator Studio source code">
+  <img src="assets/hero.png" alt="AI Creator Studio: the full source code" width="100%" />
+</a>
+
+The kit is the base. The **[full AI Creator Studio source code ($29)](https://buymeacoffee.com/reactbd/e/605148)** is the complete app: six streaming AI agents, stills and video, a content calendar, Stripe billing, tests and docs. **[Try it live first](https://aicreator.reactbd.com).**
 
 ## Foundation vs. the full AI Creator Studio
 

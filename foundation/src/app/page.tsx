@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Logo } from "@/components/brand/logo";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { Button } from "@/components/ui/button";
-import { COURSE_URL, DEMO_URL, PURCHASE_URL } from "@/lib/kit";
+import { COURSE_URL, DEMO_URL, PURCHASE_URL, REPO_URL } from "@/lib/kit";
 
 const STACK = ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "shadcn/ui", "Better Auth", "Prisma 7", "PostgreSQL"];
 
@@ -80,6 +80,22 @@ export default function Home() {
             </div>
           </aside>
         </main>
+
+        <footer className="flex flex-wrap items-center justify-between gap-3 border-t-2 border-foreground py-4 pr-20 pl-5 font-mono text-[11px] tracking-[0.12em] uppercase sm:pr-28 sm:pl-10">
+          <span className="text-muted-foreground">AI Creator Studio · foundation kit</span>
+          <nav aria-label="Links" className="flex flex-wrap gap-x-5 gap-y-2">
+            {[
+              ["▶ Free course on YouTube", COURSE_URL],
+              ["🛒 Full source code · $29", PURCHASE_URL],
+              ["🌐 Live demo", DEMO_URL],
+              ["GitHub", REPO_URL],
+            ].map(([label, href]) => (
+              <a key={href} href={href} target="_blank" rel="noreferrer" className="underline-offset-4 hover:text-primary hover:underline">
+                {label}
+              </a>
+            ))}
+          </nav>
+        </footer>
       </div>
     </div>
   );

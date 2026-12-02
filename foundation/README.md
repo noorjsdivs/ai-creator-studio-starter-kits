@@ -2,7 +2,11 @@
 
 The base layer of [AI Creator Studio](https://aicreator.reactbd.com): a Next.js 16 starter with the studio's design system, accounts, a database and the app frame. Clone it, run one command, and build your own product on top.
 
-**▶ [Watch the 13-hour course](https://youtu.be/t8Yy31EH1GM)** · **🛒 [Get the full AI Creator Studio source code ($29)](https://buymeacoffee.com/reactbd/e/605148)** · **🌐 [Live demo](https://aicreator.reactbd.com)**
+<a href="https://youtu.be/t8Yy31EH1GM" title="Watch the free 13-hour course on YouTube">
+  <img src="../assets/course-on-youtube.jpg" alt="Watch the free 13-hour course on YouTube" width="100%" />
+</a>
+
+**▶ [Watch the free 13-hour course](https://youtu.be/t8Yy31EH1GM)** · **🛒 [Get the full AI Creator Studio source code ($29)](https://buymeacoffee.com/reactbd/e/605148)** · **🌐 [Live demo](https://aicreator.reactbd.com)** · **🧰 [All starter kits](https://github.com/noorjsdivs/ai-creator-studio-starter-kits)**
 
 ## What's inside
 
